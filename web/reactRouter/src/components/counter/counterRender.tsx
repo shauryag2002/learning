@@ -1,6 +1,6 @@
 import React from 'react'
-import One from './firstParent.tsx/one'
-import Two from "./firstParent.tsx/two"
+import One from './firstParent.tsx/One'
+import Two from "./firstParent.tsx/Two"
 
 const counterRender = () => {
     return (

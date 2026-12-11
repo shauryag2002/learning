@@ -4,6 +4,7 @@ import './App.css'
 // import DashBoard from './components/Dashboard'
 import Navbar from './components/Navbar'
 import { lazy } from 'react'
+import { RecoilRoot } from 'recoil'
 
 const Landing = lazy(() => import("./components/Landing"))
 const DashBoard = lazy(() => import("./components/Dashboard"))
@@ -11,15 +12,15 @@ const DashBoard = lazy(() => import("./components/Dashboard"))
 function App() {
 
   return (
-    <>
-      <BrowserRouter >
+    <BrowserRouter >
+      <RecoilRoot>
         <Navbar />
         <Routes >
           <Route Component={Landing} path='/' />
           <Route Component={DashBoard} path='/dashboard' />
         </Routes>
-      </BrowserRouter>
-    </>
+      </RecoilRoot>
+    </BrowserRouter>
   )
 }
 
